@@ -6,6 +6,14 @@ PySide6 및 크로미움 웹 엔진(`QWebEngineView`) 기반으로 제작되었�
 
 ---
 
+## 🖥️ 프로그램 실행 화면
+
+<p align="center">
+  <img src="doc/screenshot.png" alt="EML Viewer 실행 화면" width="100%">
+</p>
+
+---
+
 ## 🌟 주요 기능
 
 ### 1. 안전한 메일 열람 및 보안 (Security First)
@@ -71,6 +79,8 @@ python main.py "D:\downloads\sample.eml"
 
 ```text
 eml-viewer/
+├── doc/
+│   └── screenshot.png          # 프로그램 실행 화면 스크린샷
 ├── core/                       # 비즈니스 로직 및 파서 코어
 │   ├── __init__.py
 │   ├── eml_parser.py           # EML 파서 (헤더, 본문, 인라인 이미지, 첨부파일 추출)
